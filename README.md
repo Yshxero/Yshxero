@@ -8,7 +8,7 @@ I build web applications, RESTful APIs, and backend systems with a focus on clea
 - 🔧 Experienced in building RESTful APIs and database-driven applications
 - ☁️ Exploring cloud technologies and backend infrastructure
 - 🤖 Leveraging AI-assisted development tools to improve my workflow
-- 🌐 Portfolio: [rs-bantaculo.vercel.app](https://rs-bantaculo.vercel.app)
+- 🌐 Portfolio: [rsbantaculo.is-a.dev](https://rsbantaculo.is-a.dev)
 
 ---
 

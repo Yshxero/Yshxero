@@ -1,10 +1,12 @@
 <div align="center">
 
-# Ray Simon Bantaculo
+<a href="https://rsbantaculo.is-a.dev">
+  <img src="./assets/banner.jpg" alt="Ray Simon Bantaculo — Software Engineer · AI/RAG · Full-Stack · Rust · IoT" width="100%" />
+</a>
 
-**Software Engineer · Full-Stack Developer · Computer Engineer**
+### Hi! I'm Ray Simon (Sym)!
 
-Building production web platforms, AI/RAG pipelines, offline-first Rust/Tauri apps, mobile tools, and IoT systems.
+Building production web platforms, AI/RAG pipelines, mobile tools, and IoT systems.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rsbantaculo.is--a.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://rsbantaculo.is-a.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ray_Simon_Bantaculo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bantaculo-raysimon/)
@@ -14,7 +16,9 @@ Building production web platforms, AI/RAG pipelines, offline-first Rust/Tauri ap
 
 ---
 
-### About Me
+### A Little About Me
+
+Hi, I'm Ray Simon, a Computer Engineer from the Philippines. I am passionate about building software that makes a difference in people's lives. I am a quick learner who picks up new technologies quickly, and I am a team player who enjoys working in a collaborative environment.
 
 - **Full-Stack & Systems:** End-to-end delivery across **React / Next.js**, **Node.js / Express**, **FastAPI**, **PostgreSQL / Prisma**, **MongoDB**, and **Redis** — with strict schema validation (`Zod` / `Pydantic`), atomic transactions, and background queues.
 - **AI, ML & Automation:** Built multimodal RAG pipelines (**Qdrant**, **BGE-M3**, **PaddleOCR**, **Gemini**), trained tabular ML models (**LightGBM**), and engineered **n8n** + **Playwright** automation workflows.
@@ -26,14 +30,74 @@ Building production web platforms, AI/RAG pipelines, offline-first Rust/Tauri ap
 
 ### Featured Projects
 
-| Project | Domain | What It Does | Core Stack | Links |
-| :--- | :--- | :--- | :--- | :--- |
-| **Remo RAG** | AI & RAG | Multimodal RAG platform (PDF, DOCX, PPTX, Excel, scanned images) with hybrid dense/sparse vector search, reranking, OCR, SSE streaming, and Prometheus/Grafana monitoring. | `FastAPI` `Next.js` `Qdrant` `BGE-M3` `PaddleOCR` `Gemini` `Docker` | [Portfolio](https://rsbantaculo.is-a.dev) |
-| **TANIM** *(BS CpE Thesis)* | AI · IoT | IoT soil-health monitoring & bilingual (EN/FIL) crop recommendation platform trained on 1,000+ soil samples (**82.29%** LightGBM accuracy, **100%** UAT pass rate, **84.25/100** SUS score). | `React` `React Native` `FastAPI` `LightGBM` `Supabase` `ESP32` `Leaflet` | [Portfolio](https://rsbantaculo.is-a.dev) |
-| **Senior Systems** | Desktop · Mobile | 100% offline, zero-network senior citizen record manager with CSV import/export + duplicate detection, paired with a companion Android app. | `Tauri v2` `Rust` `Next.js` `SQLite` `React Native` `Expo` | [Desktop](https://github.com/Yshxero/senior-systems-desktop) · [Mobile](https://github.com/Yshxero/senior-systems-mobile) |
-| **Password Manager** | Desktop · Security | Local-first encrypted desktop vault using **Argon2** key derivation, **ChaCha20-Poly1305** encryption, mutex-guarded state, and 15s auto-clearing password reveal. | `Tauri v2` `Rust` `React 19` `TypeScript` `Argon2` `ChaCha20` | [Portfolio](https://rsbantaculo.is-a.dev) |
-| **MedBooker** | Full-Stack | Multi-role healthcare booking monorepo with atomic DB transactions (race-condition safe), background job queues, and automated email reminders. | `Next.js` `Express` `Prisma` `PostgreSQL` `Redis` `BullMQ` `Resend` `Docker` | [Portfolio](https://rsbantaculo.is-a.dev) |
-| **Apartment Wi-Fi Manager** | Network · Local App | Landlord management tool controlling tenant Wi-Fi on Skyworth GN256VH routers via hardware MAC address whitelisting, 3-level hierarchy, and audit logs. | `Node.js` `Express` `SQLite` `Router API` | [Repo](https://github.com/Yshxero/Apartment-Wi-Fi-Manager) · [Live](https://apartment-wi-fi-manager.vercel.app) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://rsbantaculo.is-a.dev">
+        <img src="./assets/projects/remo-rag.jpg" alt="Remo RAG — Enterprise Multimodal RAG System" width="100%" />
+      </a>
+      <br />
+      <strong>Remo RAG</strong> · <em>AI &amp; RAG</em><br />
+      Multimodal RAG platform (PDF, DOCX, PPTX, Excel, scanned images) with hybrid dense/sparse vector search, reranking, OCR, SSE streaming, and Prometheus/Grafana monitoring.<br />
+      <code>FastAPI</code> <code>Next.js</code> <code>Qdrant</code> <code>BGE-M3</code> <code>PaddleOCR</code> <code>Gemini</code> <code>Docker</code><br />
+      <a href="https://rsbantaculo.is-a.dev">View on Portfolio →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://rsbantaculo.is-a.dev">
+        <img src="./assets/projects/tanim-web.jpg" alt="TANIM — AI Agricultural Platform & IoT System" width="100%" />
+      </a>
+      <br />
+      <strong>TANIM (BS CpE Thesis)</strong> · <em>AI &amp; IoT</em><br />
+      IoT soil-health monitoring &amp; bilingual (EN/FIL) crop recommendation platform trained on 1,000+ soil samples (<strong>82.29%</strong> LightGBM accuracy, <strong>100%</strong> UAT pass rate, <strong>84.25/100</strong> SUS score).<br />
+      <code>React</code> <code>React Native</code> <code>FastAPI</code> <code>LightGBM</code> <code>Supabase</code> <code>ESP32</code> <code>Leaflet</code><br />
+      <a href="https://rsbantaculo.is-a.dev">View on Portfolio →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Yshxero/senior-systems-desktop">
+        <img src="./assets/projects/senior-systems.jpg" alt="Senior Systems — Offline Desktop & Mobile App" width="100%" />
+      </a>
+      <br />
+      <strong>Senior Systems</strong> · <em>Desktop &amp; Mobile</em><br />
+      100% offline, zero-network senior citizen record manager with CSV import/export and duplicate detection, paired with a companion Android app.<br />
+      <code>Tauri v2</code> <code>Rust</code> <code>Next.js</code> <code>SQLite</code> <code>React Native</code> <code>Expo</code><br />
+      <a href="https://github.com/Yshxero/senior-systems-desktop">Desktop Repo →</a> · <a href="https://github.com/Yshxero/senior-systems-mobile">Mobile Repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://rsbantaculo.is-a.dev">
+        <img src="./assets/projects/password-manager.jpg" alt="Password Manager — Encrypted Desktop Vault" width="100%" />
+      </a>
+      <br />
+      <strong>Password Manager</strong> · <em>Desktop &amp; Security</em><br />
+      Local-first encrypted desktop vault using <strong>Argon2</strong> key derivation, <strong>ChaCha20-Poly1305</strong> encryption, mutex-guarded state, and 15s auto-clearing password reveal.<br />
+      <code>Tauri v2</code> <code>Rust</code> <code>React 19</code> <code>TypeScript</code> <code>Argon2</code> <code>ChaCha20</code><br />
+      <a href="https://rsbantaculo.is-a.dev">View on Portfolio →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://rsbantaculo.is-a.dev">
+        <img src="./assets/projects/medbooker.jpg" alt="MedBooker — Healthcare Booking Platform" width="100%" />
+      </a>
+      <br />
+      <strong>MedBooker</strong> · <em>Full-Stack</em><br />
+      Multi-role healthcare booking monorepo with atomic DB transactions (race-condition safe), background job queues, and automated email reminders.<br />
+      <code>Next.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Redis</code> <code>BullMQ</code> <code>Resend</code> <code>Docker</code><br />
+      <a href="https://rsbantaculo.is-a.dev">View on Portfolio →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Yshxero/Apartment-Wi-Fi-Manager">
+        <img src="./assets/projects/wifi-vendo.jpg" alt="Apartment Wi-Fi Manager — Router MAC Whitelisting System" width="100%" />
+      </a>
+      <br />
+      <strong>Apartment Wi-Fi Manager</strong> · <em>Network &amp; Local App</em><br />
+      Landlord management tool controlling tenant Wi-Fi on Skyworth GN256VH routers via hardware MAC address whitelisting, 3-level hierarchy, and audit logs.<br />
+      <code>Node.js</code> <code>Express</code> <code>SQLite</code> <code>Router API</code><br />
+      <a href="https://github.com/Yshxero/Apartment-Wi-Fi-Manager">Repo →</a> · <a href="https://apartment-wi-fi-manager.vercel.app">Live Demo →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
